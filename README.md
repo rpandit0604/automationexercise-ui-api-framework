@@ -1,6 +1,9 @@
 # Automationexercise-UI-API-Framework
 [![CI Pipeline](https://github.com/rpandit0604/automationexercise-ui-api-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/rpandit0604/automationexercise-ui-api-framework/actions/workflows/ci.yml)
 
+##Sample Report
+![Extent Report Sample](docs/extent-report-sample.png)
+
 Hybrid test automation framework built with **Java 25**, **Selenium WebDriver**, **RestAssured**, and **TestNG** to test core user, product, and cart workflows on [AutomationExercise](https://automationexercise.com).
 
 ## Test Coverage Summary (13 Automated Scenarios)
@@ -83,3 +86,5 @@ Public Demo Server Stability: Because automationexercise.com is a shared demo en
 **TestNG / Surefire XML & Logs: target/surefire-reports/**
 
 Extent HTML Report: Generated automatically after suite completion with embedded failure screenshots.
+
+
