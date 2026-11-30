@@ -1,8 +1,7 @@
 # Automationexercise-UI-API-Framework
 [![CI Pipeline](https://github.com/rpandit0604/automationexercise-ui-api-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/rpandit0604/automationexercise-ui-api-framework/actions/workflows/ci.yml)
 
-##Sample Report
-![Extent Report Sample](docs/extent-report-sample.png)
+
 
 Hybrid test automation framework built with **Java 25**, **Selenium WebDriver**, **RestAssured**, and **TestNG** to test core user, product, and cart workflows on [AutomationExercise](https://automationexercise.com).
 
@@ -60,7 +59,7 @@ automation-ui-api-framework/
 ├── Jenkinsfile                              # Declarative Jenkins CI pipeline
 └── pom.xml                                  # Maven dependencies & Surefire config
 
-
+##
 **How to Run**
 Prerequisites: JDK 25, Maven 3.9+, and Chrome/Firefox/Edge installed.
 
@@ -82,9 +81,10 @@ Google Vignette Ads: automationexercise.com frequently triggers #google_vignette
 
 Public Demo Server Stability: Because automationexercise.com is a shared demo environment, occasional HTTP 503 responses can occur under rapid consecutive API calls.
 
-**Reports**
+##Report
+
 **TestNG / Surefire XML & Logs: target/surefire-reports/**
 
 Extent HTML Report: Generated automatically after suite completion with embedded failure screenshots.
-
+![Extent Report Sample](docs/extent-report-sample.png)
 
