@@ -5,8 +5,8 @@ Hybrid test automation framework built with **Java 25**, **Selenium WebDriver**,
 ## Test Coverage Summary (13 Automated Scenarios)
 Layer | Suite XML | Count | Covered Test Cases |
 
-**API Tests** :_ api-suite.xml_ = 8 TC_API_01 to TC_API_08: Product & brand list retrieval, JSON Schema contract validation (`products-list-schema.json`), product search (positive & `400` negative), user lifecycle (create, valid login, `404` invalid login, delete cleanup) 
-**UI Tests**   :_ smoke.xml_     = 4 TC_UI_01 to TC_UI_04: Valid & invalid login flows, product search results, add-to-cart & `CartPage` verification 
+**API Tests** :_ api-suite.xml_ = 8 TC_API_01 to TC_API_08: Product & brand list retrieval, JSON Schema contract validation (`products-list-schema.json`), product search (positive & `400` negative), user lifecycle (create, valid login, `404` invalid login, delete cleanup) |
+**UI Tests**   :_ smoke.xml_     = 4 TC_UI_01 to TC_UI_04: Valid & invalid login flows, product search results, add-to-cart & `CartPage` verification |
 **Hybrid E2E** :_ Regression.xml_= 1 TC_E2E_01: API user creation (Datafaker) → UI login & add-to-cart flow → API account deletion cleanup 
 
 ## Tech Stack
