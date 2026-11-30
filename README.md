@@ -3,11 +3,11 @@
 Hybrid test automation framework built with **Java 25**, **Selenium WebDriver**, **RestAssured**, and **TestNG** to test core user, product, and cart workflows on [AutomationExercise](https://automationexercise.com).
 
 ## Test Coverage Summary (13 Automated Scenarios)
-Layer | Suite XML | Count | Covered Test Cases |
-
-**API Tests** :_ api-suite.xml_ = 8 TC_API_01 to TC_API_08: Product & brand list retrieval, JSON Schema contract validation (`products-list-schema.json`), product search (positive & `400` negative), user lifecycle (create, valid login, `404` invalid login, delete cleanup) |
-**UI Tests**   :_ smoke.xml_     = 4 TC_UI_01 to TC_UI_04: Valid & invalid login flows, product search results, add-to-cart & `CartPage` verification |
-**Hybrid E2E** :_ Regression.xml_= 1 TC_E2E_01: API user creation (Datafaker) → UI login & add-to-cart flow → API account deletion cleanup 
+| Layer | Suite XML | Count | Covered Test Cases |
+| :--- | :--- | :---: | :--- |
+| **API Tests** | `api-suite.xml` | **8** | `TC_API_01` to `TC_API_08`: Product & brand list retrieval, JSON Schema contract validation (`products-list-schema.json`), product search (positive & `400` negative), user lifecycle (create, valid login, `404` invalid login, delete cleanup) |
+| **UI Tests** | `smoke.xml` | **4** | `TC_UI_01` to `TC_UI_04`: Valid & invalid login flows, product search results, add-to-cart & `CartPage` verification |
+| **Hybrid E2E** | `Regression.xml` | **1** | `TC_E2E_01`: API user creation (`Datafaker`) → UI login & add-to-cart flow → API account deletion cleanup | 
 
 ## Tech Stack
 - **Language & Build:** Java 25, Apache Maven, Surefire Plugin (`3.5.2`)
