@@ -1,4 +1,5 @@
 # Automationexercise-UI-API-Framework
+[![CI Pipeline](https://github.com/rpandit0604/automationexercise-ui-api-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/rpandit0604/automationexercise-ui-api-framework/actions/workflows/ci.yml)
 
 Hybrid test automation framework built with **Java 25**, **Selenium WebDriver**, **RestAssured**, and **TestNG** to test core user, product, and cart workflows on [AutomationExercise](https://automationexercise.com).
 
