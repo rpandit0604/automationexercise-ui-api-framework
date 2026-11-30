@@ -2,11 +2,12 @@
 
 Hybrid test automation framework built with **Java 25**, **Selenium WebDriver**, **RestAssured**, and **TestNG** to test core user, product, and cart workflows on [AutomationExercise](https://automationexercise.com).
 
-## Why This Framework Structure?
-Instead of testing everything slowly through the browser UI, this project separates fast API checks from UI journeys and combines both in `HybridE2ETest`:
-- **API Layer (`api/client`, `api/endpoints`, `api/models`, `api/services`):** Handles request specs, endpoint paths, Jackson POJOs, service calls, and JSON Schema validation (`products-list-schema.json`).
-- **UI Layer (`base`, `constants`, `pages`, `utils`):** Uses Page Object Model (`BasePage`, `HomePage`, `LoginPage`, `ProductsPage`, `CartPage`) with `ThreadLocal<WebDriver>` (`DriverFactory`) and `listeners` for reporting.
-- **Hybrid Flow (`tests/hybrid/HybridE2ETest`):** Creates a fresh user via API (`Datafaker`), verifies login and cart flow on the UI, and deletes the test account via API during teardown so no stale test data remains.
+## Test Coverage Summary (13 Automated Scenarios)
+Layer | Suite XML | Count | Covered Test Cases |
+
+**API Tests** :_ api-suite.xml_ = 8 TC_API_01 to TC_API_08: Product & brand list retrieval, JSON Schema contract validation (`products-list-schema.json`), product search (positive & `400` negative), user lifecycle (create, valid login, `404` invalid login, delete cleanup) 
+**UI Tests**   :_ smoke.xml_     = 4 TC_UI_01 to TC_UI_04: Valid & invalid login flows, product search results, add-to-cart & `CartPage` verification 
+**Hybrid E2E** :_ Regression.xml_= 1 TC_E2E_01: API user creation (Datafaker) → UI login & add-to-cart flow → API account deletion cleanup 
 
 ## Tech Stack
 - **Language & Build:** Java 25, Apache Maven, Surefire Plugin (`3.5.2`)
@@ -56,10 +57,10 @@ automation-ui-api-framework/
 └── pom.xml                                  # Maven dependencies & Surefire config
 
 
-How to Run
+**How to Run**
 Prerequisites: JDK 25, Maven 3.9+, and Chrome/Firefox/Edge installed.
 
-Bash: 
+**Bash: **
 Run API suite only
  mvn clean test -DsuiteXmlFile=api-suite.xml
 
@@ -72,12 +73,12 @@ Run Smoke suite with visible browser
 Run full Regression suite
  mvn clean test -DsuiteXmlFile=Regression.xml -Dheadless=true
  
- Notes & Real-World Handling
+**Notes & Real-World Handling**
 Google Vignette Ads: automationexercise.com frequently triggers #google_vignette interstitial URLs on navigation clicks. BasePage detects vignette URLs, refreshes/retries cleanly, and avoids false element-click failures.
 
 Public Demo Server Stability: Because automationexercise.com is a shared demo environment, occasional HTTP 503 responses can occur under rapid consecutive API calls.
 
-Reports
-TestNG / Surefire XML & Logs: target/surefire-reports/
+**Reports**
+**TestNG / Surefire XML & Logs: target/surefire-reports/**
 
 Extent HTML Report: Generated automatically after suite completion with embedded failure screenshots.
