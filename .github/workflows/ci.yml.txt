@@ -10,12 +10,12 @@ on:
       suite:
         description: "Select TestNG Suite to execute"
         required: true
-        default: "smoke.xml"
+        default: "api-suite.xml"
         type: choice
         options:
-          - smoke.xml
           - api-suite.xml
-          - regression.xml
+          - smoke.xml
+          - Regression.xml
 
 jobs:
   run-tests:
@@ -34,7 +34,7 @@ jobs:
 
       - name: Run TestNG Suite
         run: |
-          SUITE_FILE="${{ github.event.inputs.suite || 'smoke.xml' }}"
+          SUITE_FILE="${{ github.event.inputs.suite || 'api-suite.xml' }}"
           mvn clean test -DsuiteXmlFile=$SUITE_FILE -Dheadless=true
 
       - name: Upload Extent & Surefire Reports
