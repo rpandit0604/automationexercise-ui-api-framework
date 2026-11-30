@@ -37,21 +37,25 @@ mvn clean test -DsuiteXmlFile=smoke.xml -Dheadless=false
 
 # Run full Regression suite
 mvn clean test -DsuiteXmlFile=Regression.xml -Dheadless=true
+```
 
-Notes & Real-World Handling
-Google Vignette Ads: automationexercise.com frequently triggers #google_vignette interstitial URLs on navigation clicks. BasePage detects vignette URLs, refreshes/retries cleanly, and avoids false element-click failures.
+## Notes & Real-World Handling
 
-Public Demo Server Stability: Because automationexercise.com is a shared demo environment, occasional HTTP 503 responses can occur under rapid consecutive API calls.
+* **Google Vignette Ads:** `automationexercise.com` frequently triggers `#google_vignette` interstitial URLs on navigation clicks. `BasePage` detects vignette URLs, refreshes/retries cleanly, and avoids false element-click failures.
+* **Public Demo Server Stability:** Because `automationexercise.com` is a shared demo environment, occasional `HTTP 503` responses can occur under rapid consecutive API calls.
 
-Reports
-TestNG / Surefire XML & Logs: target/surefire-reports/
+## Reports
 
-Extent HTML Report: Generated automatically after suite completion with embedded failure screenshots.
+* **TestNG / Surefire XML & Logs:** `target/surefire-reports/`
+* **Extent HTML Report:** Generated automatically after suite completion with embedded failure screenshots.
+
+### Sample Execution Report
+
 ![Extent Report Sample](docs/extent-report-sample.png)
 
+## Project Structure
 
-Project Structure
-Plaintext
+```text
 automation-ui-api-framework/
 ├── .github/
 │   └── workflows/
@@ -90,3 +94,4 @@ automation-ui-api-framework/
 │           └── log4j2.xml                   # Log4j2 configuration
 ├── Jenkinsfile                              # Declarative Jenkins CI pipeline
 └── pom.xml                                  # Maven dependencies & Surefire config
+```
